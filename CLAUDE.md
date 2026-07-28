@@ -119,3 +119,7 @@ The journal instance writes the DEVLOG entry from that summary, then updates CUR
   `git add DEVLOG.md CURRENT.md && git commit -m "Session log: YYYY-MM-DD — [Project / Activity]"`
 - Ask Diego to confirm before committing if anything in the entry feels
   uncertain or worth reviewing.
+
+## Standing Rules
+
+- Verify work before committing: run it, render it, or otherwise confirm the actual result before offering it for commit — precondition for asking, not a substitute for Diego's sign-off. See `~/OVERSEER-MANUAL.md` → "Verify Before Committing" (2026-07-22).
