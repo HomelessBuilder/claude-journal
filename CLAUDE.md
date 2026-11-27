@@ -11,7 +11,7 @@ It covers **all activity on this machine** — not just specific projects. Every
 
 It has two jobs:
 
-1. **Re-entry aid.** When Diego returns to any project or activity after an irregular gap,
+1. **Re-entry aid.** When the user returns to any project or activity after an irregular gap,
    the journal gives him fast context: what was happening, what the next
    action is, what's blocked.
 
@@ -114,12 +114,12 @@ The journal instance writes the DEVLOG entry from that summary, then updates CUR
 - When receiving a /journal handoff, write the DEVLOG entry first, then update
   the relevant project section in CURRENT.md.
 - Do not invent detail. If the summary passed in is thin, write a thin entry
-  rather than padding it. Flag to Diego that the source material was sparse.
+  rather than padding it. Flag to the user that the source material was sparse.
 - Commit both files together after writing:
   `git add DEVLOG.md CURRENT.md && git commit -m "Session log: YYYY-MM-DD — [Project / Activity]"`
-- Ask Diego to confirm before committing if anything in the entry feels
+- Ask the user to confirm before committing if anything in the entry feels
   uncertain or worth reviewing.
 
 ## Standing Rules
 
-- Verify work before committing: run it, render it, or otherwise confirm the actual result before offering it for commit — precondition for asking, not a substitute for Diego's sign-off. See `~/OVERSEER-MANUAL.md` → "Verify Before Committing" (2026-07-22).
+- Verify work before committing: run it, render it, or otherwise confirm the actual result before offering it for commit — precondition for asking, not a substitute for the user's sign-off. See `~/OVERSEER-MANUAL.md` → "Verify Before Committing" (2026-07-22).
